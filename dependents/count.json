@@ -3,6 +3,8 @@
   "label": "Dependents",
   "message": "1",
   "color": "blue",
+  "namedLogo": "minecraft",
+  "logoColor": "white",
   "total": 1,
   "categories": {
     "Weapons": 1
