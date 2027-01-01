@@ -1,0 +1,53 @@
+name: Update Dependents Directory
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'dependents/**/*.md'
+      - '.github/scripts/generate_dependents.py'
+      - '.github/workflows/index-dependents.yml'
+
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: dependents-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  update-directory:
+    name: Generate Dependent Registry
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+
+      - name: Validate generator syntax
+        run: python -m py_compile .github/scripts/generate_dependents.py
+
+      - name: Generate dependent directory
+        run: python .github/scripts/generate_dependents.py
+
+      - name: Commit generated files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add -- DEPENDENTS.md dependents/count.json dependents/projects/
+
+          if git diff --cached --quiet; then
+            echo "No generated changes to commit."
+          else
+            git commit -m "chore: update dependents directory"
+            git push
+          fi
