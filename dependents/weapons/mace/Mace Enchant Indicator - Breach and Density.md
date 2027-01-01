@@ -1,5 +1,6 @@
 ### Characteristics
 
+Project: `Mace Enchant Indicator - Breach and Density`  
 Name: `Mace Enchant Indicator - Breach and Density`  
 Creator: `PrecisionZero`  
 Category: `Weapon`  
