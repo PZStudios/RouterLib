@@ -10,11 +10,10 @@ A directory of projects that require RouterLib.
 
 | Category | Count |
 |---|---:|
-| Items | 0 |
 | Weapons | 1 |
 
 ## Directory
 
-| Name | Creator | Category | Target |
+| Name | Creator | Categories | Targets |
 |---|---|---|---|
-| [Mace Enchant Indicator - Breach and Density](weapons/mace/mace-enchant-indicator.md) | PrecisionZero | Weapon | Mace |
+| [Mace Enchant Indicator - Breach and Density](dependents/projects/Mace%20Enchant%20Indicator%20-%20Breach%20and%20Density.md) | PrecisionZero | Weapons | Mace |

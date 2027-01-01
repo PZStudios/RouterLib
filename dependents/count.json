@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "label": "Dependents",
+  "message": "1",
+  "color": "blue",
+  "total": 1,
+  "categories": {
+    "Weapons": 1
+  }
+}
