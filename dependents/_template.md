@@ -1,22 +1,22 @@
 ### Characteristics
 
-Project: `masterProjectName`
-Name: `packName`
-Creator: `creatorName`
-Category: `categoryName`
+Project: `masterProjectName`  
+Name: `packName`  
+Creator: `creatorName`  
+Category: `categoryName`  
 Target: `targetName`
 
 ### Nature
 
 Overview: `simpleDescription`
 
-State Type: `stateType`
+State Type: `stateType`  
 States: `state1, state2`
 
 ### Links
-- Modrinth: `projectURL`
+- Modrinth: `projectURL`  
 - CurseForge: `projectURL`
 
 ### Contact
-- Discord: `discordUsername`
+- Discord: `discordUsername`  
 - Email: `emailAddress`
