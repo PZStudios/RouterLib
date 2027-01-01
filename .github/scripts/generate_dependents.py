@@ -483,8 +483,6 @@ def build_count_data(projects: list[dict]) -> str:
         "label": "Dependents",
         "message": str(len(projects)),
         "color": "blue",
-        "namedLogo": "minecraft",
-        "logoColor": "white",
         "total": len(projects),
         "categories": get_category_counts(projects),
     }
