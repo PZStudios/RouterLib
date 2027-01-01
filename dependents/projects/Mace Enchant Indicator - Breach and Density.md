@@ -14,7 +14,7 @@ Overview: `Changes the colour of the mace based on Breach and Density. It also a
 <!-- BEGIN GENERATED IMPLEMENTATIONS -->
 | Category | Target | Implementation |
 |---|---|---|
-| Weapons | Mace | [Mace](../weapons/mace/Mace%20Enchant%20Indicator%20-%20Breach%20and%20Density.md) |
+| Weapons | Mace | [Mace Enchant Indicator - Breach and Density](../weapons/mace/Mace%20Enchant%20Indicator%20-%20Breach%20and%20Density.md) |
 <!-- END GENERATED IMPLEMENTATIONS -->
 
 ### Links
